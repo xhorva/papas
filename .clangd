@@ -1,0 +1,22 @@
+CompileFlags:
+  CompilationDatabase: build/debug
+  # Used for files not in compile_commands.json (e.g. new headers before reconfigure).
+  Add: [-std=c++20]
+  Compiler: clang++
+Diagnostics:
+  UnusedIncludes: Strict
+  MissingIncludes: Strict
+  ClangTidy:
+    Add:
+      - bugprone-*
+      - performance-*
+      - modernize-*
+      - concurrency-*
+    Remove:
+      - modernize-use-trailing-return-type
+      - bugprone-easily-swappable-parameters
+      - modernize-avoid-c-arrays
+InlayHints:
+  Enabled: Yes
+  ParameterNames: Yes
+  DeducedTypes: Yes

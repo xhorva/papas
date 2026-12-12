@@ -1,0 +1,9 @@
+build/
+compile_commands.json
+tags
+.cache/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json

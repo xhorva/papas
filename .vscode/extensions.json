@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "llvm-vs-code-extensions.vscode-clangd",
+    "ms-vscode.cmake-tools",
+    "vadimcn.vscode-lldb",
+    "twxs.cmake",
+    "usernamehw.errorlens",
+    "eamodio.gitlens",
+    "vscodevim.vim"
+  ],
+  "unwantedRecommendations": [
+    "ms-vscode.cpptools-extension-pack"
+  ]
+}

@@ -1,3 +1,0 @@
-/home/martin/Developer/papas/build/CMakeFiles/papas.dir
-/home/martin/Developer/papas/build/CMakeFiles/edit_cache.dir
-/home/martin/Developer/papas/build/CMakeFiles/rebuild_cache.dir
