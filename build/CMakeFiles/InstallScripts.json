@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/martin/Developer/fuzz/build/cmake_install.cmake"
+		"/home/martin/Developer/papas/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

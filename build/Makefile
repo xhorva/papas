@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/martin/Developer/fuzz
+CMAKE_SOURCE_DIR = /home/martin/Developer/papas
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/martin/Developer/fuzz/build
+CMAKE_BINARY_DIR = /home/martin/Developer/papas/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/martin/Developer/fuzz/build/CMakeFiles /home/martin/Developer/fuzz/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/martin/Developer/papas/build/CMakeFiles /home/martin/Developer/papas/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/martin/Developer/fuzz/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/martin/Developer/papas/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -129,29 +129,29 @@ papas/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/build
 .PHONY : papas/fast
 
-papas.o: papas.cxx.o
+papas.o: papas.cpp.o
 .PHONY : papas.o
 
 # target to build an object file
-papas.cxx.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/papas.cxx.o
-.PHONY : papas.cxx.o
+papas.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/papas.cpp.o
+.PHONY : papas.cpp.o
 
-papas.i: papas.cxx.i
+papas.i: papas.cpp.i
 .PHONY : papas.i
 
 # target to preprocess a source file
-papas.cxx.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/papas.cxx.i
-.PHONY : papas.cxx.i
+papas.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/papas.cpp.i
+.PHONY : papas.cpp.i
 
-papas.s: papas.cxx.s
+papas.s: papas.cpp.s
 .PHONY : papas.s
 
 # target to generate assembly for a file
-papas.cxx.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/papas.cxx.s
-.PHONY : papas.cxx.s
+papas.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/papas.dir/build.make CMakeFiles/papas.dir/papas.cpp.s
+.PHONY : papas.cpp.s
 
 # Help Target
 help:

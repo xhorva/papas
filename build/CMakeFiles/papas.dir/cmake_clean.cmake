@@ -1,7 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/papas.dir/link.d"
-  "CMakeFiles/papas.dir/papas.cxx.o"
-  "CMakeFiles/papas.dir/papas.cxx.o.d"
+  "CMakeFiles/papas.dir/papas.cpp.o"
+  "CMakeFiles/papas.dir/papas.cpp.o.d"
   "papas"
   "papas.pdb"
 )

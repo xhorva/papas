@@ -225,19 +225,6 @@ void server(void) {
             }
         }
 
-
-        /*
-        auto now = clock::now();
-        if (now - last_report >= report_interval) {
-            auto newly_processed = result_queue.try_all_pop();
-            total_bytes_processed += newly_processed;
-            std::cout << std::format("\rtotal processed: {} bytes. rate {} Mbit/s", total_bytes_processed, newly_processed * 8 * 4)
-                    << std::flush;
-            last_report = now;
-        }
-
-*/
-
         auto now = clock::now();
         auto dt = std::chrono::duration<double>(now - last_report).count();
         if (dt >= std::chrono::duration<double>(report_interval).count()) {

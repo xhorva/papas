@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/martin/Developer/fuzz/papas.cxx" "CMakeFiles/papas.dir/papas.cxx.o" "gcc" "CMakeFiles/papas.dir/papas.cxx.o.d"
+  "/home/martin/Developer/papas/papas.cpp" "CMakeFiles/papas.dir/papas.cpp.o" "gcc" "CMakeFiles/papas.dir/papas.cpp.o.d"
   "" "papas" "gcc" "CMakeFiles/papas.dir/link.d"
   )
 
