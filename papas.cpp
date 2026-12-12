@@ -1,5 +1,5 @@
-#include <format>
 #include <thread>
+#include <format>
 #include <iostream>
 #include <array>
 #include <cstddef>
@@ -13,16 +13,17 @@
 #include <thread>
 #include <utility>
 #include <queue>
-#include <future>
 #include <sys/epoll.h>
 #include <sched.h>
 #include <fstream>
 #include <string>
 #include <cstdlib>
+#include <condition_variable>
+#include <mutex>
 #include <algorithm>
 
-typedef uint32_t u32;
-typedef uint64_t u64;
+using u32 = uint32_t;
+using u64 = uint64_t;
 constexpr uint16_t port_num = 5000;
 constexpr u64 max_events = 32;
 
@@ -154,7 +155,8 @@ size_t worker_count() {
     return effective_cpus();
 }
 
-void server(void) {
+void server() {
+
     // n-threads can handle up to n concurrent connections.
     // do_work() is CPU-bound, so one worker per usable CPU.
     const size_t a = worker_count();

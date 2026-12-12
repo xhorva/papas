@@ -1,6 +1,7 @@
 build/
 compile_commands.json
 tags
+.claude/
 .cache/
 .vscode/*
 !.vscode/settings.json
